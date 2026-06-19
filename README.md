@@ -13,6 +13,7 @@
 - Cloned and opened repository in Cursor
 - Created and updated the README.md file
 - Tracked changes using Git
+- Committed and pushed changes to GitHub
 ## Issues Encountered
 - Initially unfamiliar with Cursor interface, so I was confused about where to add and install Claude Code and Codex extensions
 - Unable to log in to Claude Code directly from Cursor at first due to authentication flow and requirements
