@@ -1,4 +1,4 @@
-# AI-Powered SEO Content Production — Playbook / SOP
+# Task 3 - AI-Powered SEO Content Production — Playbook / SOP
 
 ## Workflow Overview
 
