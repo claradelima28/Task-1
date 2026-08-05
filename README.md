@@ -83,6 +83,22 @@ keeping the curation and scoring step human-reviewed — automation handles coll
 The `generate_repo.py` script in this repo turns structured research data into the `research/` folder you see here, so re-running 
 it (or extending it with new experts) doesn't require hand-editing markdown files one by one.
 
+---
+
+# Task 3: AI-Powered SEO Content Production — Playbook / SOP
+
+Based on the expert research collected in Task 2, this playbook provides a structured 10-step SOP for AI-powered SEO content production, with citations from all 10 experts researched.
+
+## What's in here
+
+- [`playbook-new.md`](./playbook-new.md) — Full playbook including:
+  - 10-step SOP with best practices & citations per step
+  - Where experts disagree (3 examples)
+  - What I rejected and why (2 ideas)
+  - My original ideas (2 ideas)
+  - Weaknesses of this playbook
+  - Who I would NOT recommend following and why
+
 ## Last updated
 
-June 21, 2026
+August 5, 2026
